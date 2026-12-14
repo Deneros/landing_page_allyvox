@@ -22,21 +22,6 @@ export interface FeatureCard {
   description: string;
 }
 
-export interface PricingPlan {
-  name: string;
-  price: string;
-  period: string;
-  billing: string;
-  description: string;
-  cta: string;
-  /** Nota bajo el boton. Vacia si el plan no la necesita. */
-  note: string;
-  /** Encabezado de la lista, del tipo "Todo lo de Inicio, mas:". */
-  inherits: string;
-  features: string[];
-  featured: boolean;
-}
-
 export interface LandingCopy {
   hero: {
     badge: string;
@@ -91,13 +76,6 @@ export interface LandingCopy {
     steps: { num: string; title: string; description: string; image: string; alt: string }[];
     ctaPrimary: string;
     ctaSecondary: string;
-  };
-
-  pricing: {
-    title: Titled;
-    description: string;
-    plans: PricingPlan[];
-    addons: { title: Titled; link: string; items: { title: string; description: string }[] };
   };
 
   demo: {

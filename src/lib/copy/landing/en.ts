@@ -139,77 +139,6 @@ export const en: LandingCopy = {
     ctaSecondary: 'Watch the demo',
   },
 
-  pricing: {
-    title: { lead: 'Pricing that follows', accent: 'your growth' },
-    description: 'Pick the plan that matches your call volume. You can move up whenever you need to.',
-    plans: [
-      {
-        name: 'Starter plan',
-        price: '$19',
-        period: '/ month',
-        billing: 'billed monthly',
-        description:
-          'Our standard package. Provides the best of what VoxAlly can do for your team.',
-        cta: 'Get started',
-        note: '',
-        inherits: '',
-        features: [
-          '5,000 calls per month',
-          'Standard voice recognition',
-          '2 languages supported',
-          'Email support',
-        ],
-        featured: false,
-      },
-      {
-        name: 'Professional plan',
-        price: '$49',
-        period: '/ month',
-        billing: 'billed monthly',
-        description:
-          'Our premium package. Provides advanced features for growing teams.',
-        cta: 'Get started',
-        note: '',
-        inherits: '',
-        features: [
-          '25,000 calls per month',
-          'Advanced voice recognition',
-          '10+ languages supported',
-          'Priority email and chat support',
-        ],
-        featured: true,
-      },
-      {
-        name: 'Enterprise plan',
-        price: 'Custom',
-        period: '',
-        billing: 'tailored',
-        description:
-          'Custom enterprise solutions. Contact us for tailored pricing and features.',
-        cta: 'Contact sales',
-        note: '',
-        inherits: '',
-        features: [
-          'Unlimited voice queries',
-          'Custom AI model training',
-          'All languages supported',
-          'Dedicated account manager',
-        ],
-        featured: false,
-      },
-    ],
-    addons: {
-      title: { lead: 'Scale up when', accent: 'you need to' },
-      link: 'See all add-ons',
-      items: [
-        { title: 'Extra users', description: 'Add seats without changing plan.' },
-        { title: 'Extra calls', description: 'Additional packs when volume climbs.' },
-        { title: 'Managed service', description: 'Our team runs your campaigns.' },
-        { title: 'Custom integrations', description: 'We connect whatever your operation needs.' },
-      ],
-    },
-  },
-
   demo: {
     badge: 'Demo',
     title: { lead: 'See VoxAlly', accent: 'from the inside' },
@@ -227,7 +156,7 @@ export const en: LandingCopy = {
       },
       {
         q: 'How does pricing work?',
-        a: 'You pay a monthly plan sized to the call volume you need. If you run short, you add an extra pack or move up a plan.',
+        a: 'You pay a monthly plan in US dollars that includes a credit balance for AI calls, SMS, WhatsApp and Messenger. Only AI replies and call minutes use credits. If you run short, you buy extra credits that never expire or move up a plan.',
       },
       {
         q: 'Is there a free trial?',

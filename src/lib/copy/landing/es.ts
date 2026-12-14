@@ -145,77 +145,6 @@ export const es: LandingCopy = {
     ctaSecondary: 'Ver la demo',
   },
 
-  pricing: {
-    title: { lead: 'Precios que acompañan', accent: 'tu crecimiento' },
-    description: 'Elige según el volumen de llamadas. Puedes cambiar de plan cuando lo necesites.',
-    plans: [
-      {
-        name: 'Plan Inicial',
-        price: '$19',
-        period: '/ mes',
-        billing: 'facturación mensual',
-        description:
-          'Nuestro paquete estándar. Proporciona lo mejor de lo que VoxAlly puede hacer por tu equipo.',
-        cta: 'Comenzar',
-        note: '',
-        inherits: '',
-        features: [
-          '5.000 llamadas al mes',
-          'Reconocimiento de voz estándar',
-          'Soporte de 2 idiomas',
-          'Soporte por email',
-        ],
-        featured: false,
-      },
-      {
-        name: 'Plan Profesional',
-        price: '$49',
-        period: '/ mes',
-        billing: 'facturación mensual',
-        description:
-          'Nuestro paquete premium. Proporciona funciones avanzadas para equipos en crecimiento.',
-        cta: 'Comenzar',
-        note: '',
-        inherits: '',
-        features: [
-          '25.000 llamadas al mes',
-          'Reconocimiento de voz avanzado',
-          'Soporte de 10+ idiomas',
-          'Soporte prioritario por email y chat',
-        ],
-        featured: true,
-      },
-      {
-        name: 'Plan Empresarial',
-        price: 'Custom',
-        period: '',
-        billing: 'a medida',
-        description:
-          'Soluciones empresariales personalizadas. Contáctanos para precios y funciones a medida.',
-        cta: 'Contactar ventas',
-        note: '',
-        inherits: '',
-        features: [
-          'Consultas de voz ilimitadas',
-          'Entrenamiento de modelo IA personalizado',
-          'Todos los idiomas soportados',
-          'Gerente de cuenta dedicado',
-        ],
-        featured: false,
-      },
-    ],
-    addons: {
-      title: { lead: 'Amplía cuando', accent: 'haga falta' },
-      link: 'Ver todos los complementos',
-      items: [
-        { title: 'Usuarios extra', description: 'Suma asientos sin cambiar de plan.' },
-        { title: 'Llamadas adicionales', description: 'Paquetes extra cuando sube el volumen.' },
-        { title: 'Servicio gestionado', description: 'Nuestro equipo opera tus campañas.' },
-        { title: 'Integraciones a medida', description: 'Conectamos lo que tu operación necesite.' },
-      ],
-    },
-  },
-
   demo: {
     badge: 'Demo',
     title: { lead: 'Mira VoxAlly', accent: 'por dentro' },
@@ -234,7 +163,7 @@ export const es: LandingCopy = {
       },
       {
         q: '¿Cómo funciona el precio?',
-        a: 'Pagas un plan mensual dimensionado al volumen de llamadas que necesitas. Si te quedas corto, añades un paquete adicional o pasas al siguiente plan.',
+        a: 'Pagas un plan mensual en dólares que incluye una bolsa de créditos para llamadas, SMS, WhatsApp y Messenger con IA. Solo se descuentan las respuestas de la IA y los minutos de llamada. Si te quedas corto, compras créditos adicionales que no expiran o pasas al siguiente plan.',
       },
       {
         q: '¿Hay prueba gratuita?',

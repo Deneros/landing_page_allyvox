@@ -2,6 +2,7 @@
 
 import { useLayout } from '@/lib/context';
 import { landingCopy } from '@/lib/copy/landing';
+import { pricingCopy } from '@/lib/copy/pricing';
 import {
   IlustracionAgentes,
   IlustracionAnalisis,
@@ -58,7 +59,7 @@ export default function Home() {
       <Managed copy={copy.managed} />
       <Comparison copy={copy.comparison} />
       <HowItWorks copy={copy.howItWorks} />
-      <Pricing copy={copy.pricing} />
+      <Pricing copy={pricingCopy[language]} language={language} />
       <Demo copy={copy.demo} />
       <Faq copy={copy.faq} />
       <FinalCta copy={copy.finalCta} />
